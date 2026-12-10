@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Світ моїх захоплень — спорт</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #222;
+            line-height: 1.6;
+            animation: appear 1.2s ease;
+        }
+
+        /* Анімація появи */
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        header {
+            background-color: #123c69;
+            color: white;
+            padding: 20px;
+        }
+
+        .header-container {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 33px;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        /* Головний блок */
+        .hero {
+            text-align: center;
+            padding: 20px 20px;
+            background-color: #dbeafe;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            color: #123c69;
+            animation: titleMove 2s infinite alternate;
+        }
+
+        @keyframes titleMove {
+            from {
+                transform: translateY(0);
+            }
+            to {
+                transform: translateY(-8px);
+            }
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 1000px;
+            margin: 15px auto;
+        }
+
+        .hero img {
+            display: block;
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            margin: 25px auto;
+            border-radius: 15px;
+            transition: 0.5s;
+        }
+
+        /* Анімація зображення */
+        .hero img:hover {
+            transform: scale(1.04);
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #123c69;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #2563a6;
+            transform: scale(1.08);
+        }
+
+        /* Картки */
+        .interests {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .interests h2 {
+            text-align: center;
+            color: #123c69;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            flex: 1 1 280px;
+            max-width: 340px;
+            background-color: white;
+            padding: 20px;
+            border: 2px solid #dbeafe;
+            border-radius: 12px;
+            text-align: center;
+            margin: 5px;
+            transition: 0.5s;
+            animation: appear 1.5s ease;
+        }
+
+        /* Анімація карток */
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 130%;
+            max-width: 300px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 80px;
+            transition: 1.05s;
+        }
+
+        .card img:hover {
+            transform: scale(1);
+        }
+
+        .card h3 {
+            color: #123c69;
+        }
+
+        /* Мультимедійний блок */
+        .media {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px 20px;
+            text-align: center;
+            background-color: #dbeafe;
+            border-radius: 15px;
+        }
+
+        .media h2 {
+            color: #123c69;
+        }
+
+        video {
+            width: 100%;
+            max-width: 650px;
+            border-radius: 12px;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 450px;
+            margin: 15px 0;
+        }
+
+        footer {
+            background-color: #123c69;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: #ffd166;
+        }
+
+        /* Адаптація для телефонів */
+        @media (max-width: 600px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            .hero {
+                padding: 30px 15px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .interests h2 {
+                font-size: 25px;
+            }
+
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+            }
+        }
+		    .sport-gif {
+        display: block;
+        width: 80%;
+        max-width: 2000px;
+        height: auto;
+        margin: 50px auto;
+        border-radius: 50px;
+    }
+    } 
+	
+/* Картки видів спорту */
+.sport-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 100px;
+    margin-top: 100px;
+}
+
+.sport-card {
+    background-color: #f0f4f8;
+    padding: 25px;
+    border-radius: 80px;
+    border-left: 5px solid #123c69;
+    transition: 0.3s;
+}
+
+.sport-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 05px 10px rgba(0, 0, 0, 0.15);
+}
+
+.sport-card h3 {
+    color: #123c69;
+    margin-bottom: 30px;
+    font-size: 27px;
+}
+
+.sport-card p {
+    margin-bottom: 20px;
+}
+} 
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo">Світ спорту</div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="#about">Про мене</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <h1>Світ моїх захоплень — спорт</h1>
+
+    <p>
+        Спорт — це рух, енергія, сила волі та командний дух.
+        Він допомагає розвиватися, відпочивати й досягати нових цілей.
+    </p>
+
+    <!-- Графічний елемент -->
+    <img
+        src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1200&q=80"
+        alt="Люди займаються спортом">
+
+    <a href="#about" class="button">Дізнатися більше</a>
+</section>
+
+<section class="interests" id="about">
+
+    <h2>Чому я люблю спорт?</h2>
+
+    <div class="cards" id="gallery">
+
+        <article class="card">
+            <img
+                src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=600&q=80"
+                alt="Футбольне поле">
+
+            <div class="sport-card">
+            <h3> Футбол</h3>
+            <p>
+                Футбол — командна гра, у якій дві команди
+                намагаються забити м'яч у ворота суперника.
+            </p>
+            <p><b>Цікавий факт:</b> футбол є одним із найпопулярніших
+            видів спорту у світі. Чемпіонат світу з футболу
+            проводять кожні чотири роки.</p>
+            <p><b>Користь:</b> розвиває витривалість,
+            швидкість і командну роботу.</p>
+        </div>
+        </article>
+
+        <article class="card">
+            <img
+                src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=600&q=80"
+                alt="Баскетбольний м'яч">
+
+         <div class="sport-card">
+            <h3> Баскетбол</h3>
+            <p>
+                Баскетбол — командна гра, мета якої полягає
+                в тому, щоб закинути м'яч у кошик суперника.
+            </p>
+            <p><b>Цікавий факт:</b> баскетбол винайшли
+            у 1891 році в США. Спочатку для гри використовували
+            кошики для персиків.</p>
+            <p><b>Користь:</b> покращує координацію,
+            спритність і швидкість реакції.</p>
+        </div>
+        </article>
+
+        <article class="card">
+            <img
+                src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=600&q=80"
+                alt="Плавання">
+
+            <div class="sport-card">
+            <h3>Плавання</h3>
+            <p>
+                Плавання — це вид спорту, у якому учасники
+                долають дистанції у воді різними стилями.
+            </p>
+            <p><b>Цікавий факт:</b> плавання є одним
+            із видів спорту, представлених на Олімпійських
+            іграх із 1896 року.</p>
+            <p><b>Користь:</b> залучає багато груп м'язів
+            і допомагає розвивати координацію рухів.</p>
+        </div>
+        </article>
+
+    </div>
+	 <div class="sport-card">
+            <h3>Легка атлетика</h3>
+            <p>
+                Легка атлетика об'єднує біг, стрибки,
+                метання та спортивну ходьбу.
+            </p>
+            <p><b>Цікавий факт:</b> змагання з легкої атлетики
+            входили до програми перших Олімпійських ігор
+            сучасності у 1896 році.</p>
+            <p><b>Користь:</b> сприяє розвитку витривалості,
+            координації та загальної фізичної підготовки.</p>
+        </div>
+		 </article>
+		 
+     <div class="sport-card">
+            
+
+
+<!-- Мультимедійні елементи -->
+	<section class="sport-video">
+    <h2>Спорт — це сила, енергія та рух!</h2>
+
+    <img src="Енергія спорту_ рух до перемоги.gif"
+         alt="Анімація про спорт"
+         class="sport-gif">
+</section>
+
+<footer id="contacts.html">
+    <p>Федорченко Максим</p>
+    <a href="#home">На початок сторінки</a>
+</footer>
+
+</body>
+</html>

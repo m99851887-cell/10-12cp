@@ -1,0 +1,407 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Контакти — Світ спорту</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #222;
+        }
+
+        header {
+            background-color: #123c69;
+            color: white;
+            padding: 20px;
+        }
+
+        .header-container {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 12px;
+        }
+
+        h1, h2 {
+            color: #123c69;
+            text-align: center;
+        }
+
+        .contact-info {
+            font-size: 18px;
+            line-height: 2;
+        }
+
+        /* Форма зворотного зв'язку */
+
+        .feedback-form {
+            margin-top: 35px;
+            padding: 25px;
+            background-color: #f0f4f8;
+            border-radius: 12px;
+        }
+
+        .feedback-form label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 7px;
+            font-weight: bold;
+            color: #123c69;
+        }
+
+        .feedback-form input,
+        .feedback-form select,
+        .feedback-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #b8c7d9;
+            border-radius: 7px;
+            font-size: 16px;
+            font-family: Arial, sans-serif;
+        }
+
+        .feedback-form textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .feedback-form input:focus,
+        .feedback-form select:focus,
+        .feedback-form textarea:focus {
+            outline: 2px solid #2563a6;
+        }
+
+        button {
+            display: block;
+            width: 100%;
+            margin-top: 20px;
+            padding: 13px;
+            background-color: #123c69;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2563a6;
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: wait;
+        }
+
+        .status {
+            margin-top: 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* Опубліковані повідомлення */
+
+        .messages {
+            margin-top: 35px;
+        }
+
+        .message-card {
+            background-color: #f0f4f8;
+            border-left: 5px solid #123c69;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 7px;
+            overflow-wrap: anywhere;
+        }
+
+        .message-card h3 {
+            color: #123c69;
+            margin-top: 0;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #123c69;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 20px;
+        }
+
+        .button:hover {
+            background-color: #2563a6;
+        }
+
+        footer {
+            background-color: #123c69;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Адаптація для телефонів */
+
+        @media (max-width: 600px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+
+            main {
+                margin: 20px 10px;
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+
+            .feedback-form {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo"> Світ спорту</div>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Головна</a></li>
+                    <li><a href="index.html#about">Про мене</a></li>
+                    <li><a href="index.html#gallery">Галерея</a></li>
+                    <li><a href="contacts.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <h1>Контакти</h1>
+
+        <p>
+            Вітаю на сторінці контактів мого сайту!
+            Тут можна залишити свій відгук, коментар
+            або пропозицію.
+        </p>
+
+        <div class="contact-info">
+            <p><strong>Автор:</strong> Учень 11 класу</p>
+            <p><strong>Тема сайту:</strong> Спорт</p>
+            <p><strong>Місце проживання:</strong> Україна</p>
+            <p><strong>Номер телефону:</strong> 099*******</p>
+        </div>
+
+        <!-- Форма зворотного зв'язку -->
+
+        <section class="feedback-form">
+
+            <h2>Зворотний зв'язок</h2>
+
+            <form id="feedbackForm">
+
+                <label for="name">Ваше ім'я:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Введіть ваше ім'я"
+                    required>
+
+                <label for="email">Електронна пошта:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@gmail.com"
+                    required>
+
+                <label for="type">Тип повідомлення:</label>
+                <select id="type" name="type" required>
+                    <option value="Коментар">Коментар</option>
+                    <option value="Відгук">Відгук</option>
+                    <option value="Пропозиція">Пропозиція</option>
+                    <option value="Скарга">Скарга</option>
+                </select>
+
+                <label for="message">Ваше повідомлення:</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Напишіть своє повідомлення..."
+                    required></textarea>
+
+                <button type="submit" id="sendButton">
+                    Надіслати
+                </button>
+
+                <p class="status" id="status"></p>
+
+            </form>
+
+        </section>
+
+        <!-- Блок відображення повідомлень -->
+
+        <section class="messages">
+            <h2>Повідомлення відвідувачів</h2>
+
+            <div id="messagesList">
+                <p>Поки що повідомлень немає.</p>
+            </div>
+        </section>
+
+        <a href="index.html" class="button">
+            Повернутися на головну
+        </a>
+
+    </main>
+
+    <footer>
+        <p>© 2026. Сайт створив учень.</p>
+    </footer>
+
+    <!-- JavaScript -->
+
+    <script>
+
+        const form = document.getElementById("feedbackForm");
+        const statusText = document.getElementById("status");
+        const sendButton = document.getElementById("sendButton");
+        const messagesList = document.getElementById("messagesList");
+
+        form.addEventListener("submit", async function(event) {
+
+            event.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const type = document.getElementById("type").value;
+            const message = document.getElementById("message").value.trim();
+
+            if (!name || !email || !message) {
+                statusText.textContent = "Заповніть усі поля!";
+                return;
+            }
+
+            sendButton.disabled = true;
+            statusText.textContent = "Надсилання...";
+
+            try {
+
+                const response = await fetch(
+                    "https://formspree.io/f/mgayogld",
+                    {
+                        method: "POST",
+                        body: new FormData(form),
+                        headers: {
+                            "Accept": "application/json"
+                        }
+                    }
+                );
+
+                if (!response.ok) {
+                    throw new Error("Помилка надсилання");
+                }
+
+
+                const card = document.createElement("div");
+                card.className = "message-card";
+
+                const author = document.createElement("h3");
+                author.textContent = "Автор: " + name;
+
+                const messageType = document.createElement("p");
+                messageType.textContent = "Тип: " + type;
+
+                const messageText = document.createElement("p");
+                messageText.textContent = message;
+
+                card.appendChild(author);
+                card.appendChild(messageType);
+                card.appendChild(messageText);
+
+
+                if (messagesList.querySelector("p")) {
+                    messagesList.innerHTML = "";
+                }
+
+                messagesList.prepend(card);
+
+                statusText.textContent = "Повідомлення успішно надіслано!";
+
+                form.reset();
+
+            } catch (error) {
+
+                statusText.textContent =
+                    "Не вдалося надіслати повідомлення. Спробуйте ще раз.";
+
+            } finally {
+
+                sendButton.disabled = false;
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
